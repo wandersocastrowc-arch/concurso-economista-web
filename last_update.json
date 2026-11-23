@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-11-19T19:50",
-  "total": 84,
-  "novos": 3,
-  "encerrados_neste_run": 0,
+  "timestamp": "2026-11-23T23:12",
+  "total": 85,
+  "novos": 1,
+  "encerrados_neste_run": 1,
   "por_status": {
-    "closed": 1,
+    "closed": 2,
     "soon": 3,
     "monitor": 58,
     "open": 22
   },
   "por_categoria": {
     "economista": 3,
-    "aceita": 81
+    "aceita": 82
   }
 }

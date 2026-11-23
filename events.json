@@ -1898,7 +1898,7 @@
       "salario": "",
       "prazo": "Inscricao ate 2026-11-22",
       "prazoSort": "2026-11-22",
-      "status": "open",
+      "status": "closed",
       "novo": true,
       "addedOn": "2026-11-19",
       "fonte": "RSS",
@@ -1927,6 +1927,29 @@
       "fonte": "RSS",
       "obs": "Descoberto via RSS - confira o edital oficial e as formacoes aceitas.",
       "link": "https://concursos.estrategia.com/portal/pedido-esclarecimento-pat-sefaz-sc/"
+    },
+    {
+      "id": "rss-concurso-antt-720-vagas-solicitadas-ao-mgi",
+      "nome": "Concurso ANTT: 720 vagas solicitadas ao MGI",
+      "inst": "Blog Gran Cursos Online — Notícias de Concursos Públicos",
+      "categoria": "aceita",
+      "areas": [
+        "concurso"
+      ],
+      "ambito": "federal",
+      "local": "A confirmar",
+      "municipio": "A confirmar",
+      "banca": "a definir",
+      "vagas": "",
+      "salario": "",
+      "prazo": "Inscricao ate 2616-06-25",
+      "prazoSort": "2616-06-25",
+      "status": "open",
+      "novo": true,
+      "addedOn": "2026-11-23",
+      "fonte": "RSS",
+      "obs": "Descoberto via RSS - confira o edital oficial e as formacoes aceitas.",
+      "link": "https://blog.grancursosonline.com.br/concurso-antt/"
     }
   ]
 }
