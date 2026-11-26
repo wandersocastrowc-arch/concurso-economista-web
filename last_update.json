@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-11-23T23:12",
+  "timestamp": "2026-11-26T20:48",
   "total": 85,
-  "novos": 1,
-  "encerrados_neste_run": 1,
+  "novos": 0,
+  "encerrados_neste_run": 0,
   "por_status": {
     "closed": 2,
     "soon": 3,
