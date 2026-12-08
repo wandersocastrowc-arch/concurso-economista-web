@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-04T07:27",
-  "total": 88,
+  "timestamp": "2026-12-08T01:04",
+  "total": 89,
   "novos": 1,
   "encerrados_neste_run": 0,
   "por_status": {
     "closed": 2,
     "soon": 3,
-    "monitor": 61,
+    "monitor": 62,
     "open": 22
   },
   "por_categoria": {
     "economista": 3,
-    "aceita": 85
+    "aceita": 86
   }
 }
